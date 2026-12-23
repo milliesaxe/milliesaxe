@@ -8,7 +8,7 @@
 
 <div align="center">
 
-[pony towns sienna shaw !!](https://github.com/title-town) - [sienna shaws #1 fan !](https://github.com/pt-hall-of-media)
+[pony towns sienna shaw !!](https://github.com/title-town) - [sienna shaws #1 fan !](https://github.com/pt-hall-of-media) - [wenclair duo with davhie:3](https://github.com/pt-everypony)
 
 </div>
 
